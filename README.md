@@ -4,7 +4,9 @@ Manuel interactif du générateur de fonctions (GBF) Rigol DG1022Z, pour les ét
 
 ## Utilisation
 
-Téléchargez `manuel-gbf-dg1022z.html` et ouvrez-le dans un navigateur. Tout est dans ce fichier : il fonctionne sans Internet, sur ordinateur et sur téléphone.
+En ligne : https://fpalmino-lab.github.io/MP-GBF-Rigol-DG1022Z/
+
+Hors ligne : téléchargez `manuel-gbf-dg1022z.html` et ouvrez-le dans un navigateur. Tout est dans ce fichier : il fonctionne sans Internet, sur ordinateur et sur téléphone.
 
 ## Contenu
 
