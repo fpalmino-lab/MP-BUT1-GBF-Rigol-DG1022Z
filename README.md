@@ -1,10 +1,10 @@
-# MP-GBF-Rigol-DG1022Z
+# MP-BUT1-GBF-Rigol-DG1022Z
 
 Manuel interactif du générateur de fonctions (GBF) Rigol DG1022Z, pour les étudiants de première année de BUT Mesures Physiques.
 
 ## Utilisation
 
-En ligne : https://fpalmino-lab.github.io/MP-GBF-Rigol-DG1022Z/
+En ligne : https://fpalmino-lab.github.io/MP-BUT1-GBF-Rigol-DG1022Z/
 
 Hors ligne : téléchargez `manuel-gbf-dg1022z.html` et ouvrez-le dans un navigateur. Tout est dans ce fichier : il fonctionne sans Internet, sur ordinateur et sur téléphone.
 
