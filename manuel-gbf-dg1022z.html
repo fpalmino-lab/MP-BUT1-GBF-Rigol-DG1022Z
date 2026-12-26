@@ -79,6 +79,7 @@ summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;margin-top:20px}.facts b{display:block;font-size:30px;line-height:1.1}
 .chk{padding-left:1.3em;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px 56px}
 footer{background:#17181a;color:#e9e7e1;font-size:15px}
+.sig{font-size:13px;color:#9b9a96;margin:14px 0 0}
 @media(max-width:999px),(max-height:559px){.dev{max-width:900px;margin:auto}.bench{display:contents}.mon{display:block;position:sticky;top:0;z-index:3;padding:6px max(4vw,16px) 10px;box-shadow:0 6px 12px rgb(0 0 0/.18)}.devw{padding:12px max(4vw,16px) 24px}
 .scope{margin-top:8px;flex-direction:row;gap:12px;padding:8px}.crt{min-height:clamp(120px,24vh,200px)}.meas{grid-template-columns:1fr;align-content:center;margin:0;width:104px;flex:none}.meas div{line-height:1.2}
 .tabs{flex-wrap:nowrap;overflow-x:auto;padding:12px 4px 8px;margin-inline:-4px}.tabs button{flex:none}.two,.app{grid-template-columns:minmax(0,1fr)}}
@@ -128,7 +129,7 @@ footer{background:#17181a;color:#e9e7e1;font-size:15px}
 <label>Base de temps de l'oscilloscope<select id="tdiv"></select></label><label>Calibre vertical de l'oscilloscope<select id="vdiv"></select></label></div>
 </div></div>
 </main>
-<footer class="band"><div class="in"><p>Contenu établi d'après la <a href="https://jeulin.com/media/akeneo_connector/asset_files/N/o/Notice_Rigol_G__n__rateur_DG1022Z_294957_EN_0a48.pdf">notice officielle Rigol de la série DG1000Z</a> (en anglais). Document pédagogique indépendant, non édité par Rigol. L'appareil simulé est limité aux commandes de base.</p></div></footer>
+<footer class="band"><div class="in"><p>Contenu établi d'après la <a href="https://jeulin.com/media/akeneo_connector/asset_files/N/o/Notice_Rigol_G__n__rateur_DG1022Z_294957_EN_0a48.pdf">notice officielle Rigol de la série DG1000Z</a> (en anglais). Document pédagogique indépendant, non édité par Rigol. L'appareil simulé est limité aux commandes de base.</p><p class="sig">Palmino F. · IUT NFC Dpt Mesures Physiques</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),fr=(x,n=3)=>Number(x.toPrecision(n)).toLocaleString('fr-FR',{maximumFractionDigits:6});
 const W={sine:{n:'Sine',cf:2*Math.SQRT2,max:25e6,fr:'Sinus'},square:{n:'Squ',cf:2,max:25e6,fr:'Carré'},ramp:{n:'Ramp',cf:2*Math.sqrt(3),max:5e5,fr:'Triangle'}};
